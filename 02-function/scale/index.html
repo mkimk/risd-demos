@@ -34,6 +34,7 @@
 
     <script>
 
+
       function changeValue(currentPx, deltaPx, minPx = 60, maxPx = 320) {
         const next = currentPx + deltaPx;
         return Math.max(minPx, Math.min(maxPx, next));
@@ -46,7 +47,6 @@
 
 
       let sizePx = 100;          // starting size
-      let blue   = 200;          // starting blue channel
       const step = 20;           // size step
     
       function render() {
@@ -58,7 +58,7 @@
       inc.addEventListener('click', () => {
           sizePx = changeValue(sizePx, +step, 60, 320);
           render();
-        });
+       });
 
       dec.addEventListener('click', () => {
         sizePx = changeValue(sizePx, -step, 60, 320);

@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pattern Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="controls">
+
+    <label>Number of elements</label>
+    <input type="range" id="count"
+           min="1" max="100" value="24">
+
+    <label>Element size</label>
+    <input type="range" id="size"
+           min="10" max="60" value="30">
+
+    <select id="pattern">
+      <option value="uniform">Uniform</option>
+      <option value="alternating">Alternating</option>
+      <option value="random">Random</option>
+    </select>
+
+    <button id="generate">Generate Pattern</button>
+
+  </div>
+
+  <div id="container"></div>
+
+</body>
+</html>
